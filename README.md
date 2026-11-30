@@ -208,7 +208,8 @@ mise run ruby
 
 [MIT](LICENSE)
 
-[build-badge]: https://aaronmallen.dev/aaron/hanami-settings-stores/actions/workflows/build.yml/badge.svg?branch=main&style=for-the-badge
+[build-badge]:
+https://aaronmallen.dev/aaron/hanami-settings-stores/actions/workflows/build.yml/badge.svg?branch=main&style=for-the-badge
 [build-workflow]: https://aaronmallen.dev/aaron/hanami-settings-stores/actions?workflow=build.yml
 [discord-badge]:
 https://img.shields.io/discord/1441938388780585062?style=for-the-badge&logo=discord&logoColor=white&label=Discord&labelColor=%235865F2
